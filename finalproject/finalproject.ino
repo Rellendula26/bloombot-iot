@@ -1,6 +1,6 @@
 #define BLYNK_TEMPLATE_ID "YOUR_TEMPLATE_ID"
 #define BLYNK_TEMPLATE_NAME "My Flower"
-#define BLYNK_AUTH_TOKEN "4Ja3LP4lbdNpRQKyk9Zr-rcgS_10OQaS"
+#define BLYNK_AUTH_TOKEN "YOUR AUTH TOKEN"
 
 #include <Wire.h>
 #include <WiFiS3.h>
@@ -8,8 +8,8 @@
 #include <LiquidCrystal_I2C.h>
 #include <Servo.h>
 
-char ssid[] = "Ritu Iphone";
-char pass[] = "ritu2626";
+char ssid[] = "YOUR NETWORK";
+char pass[] = "YOUR PASSWORD";
 
 LiquidCrystal_I2C lcd(0x27, 16, 2);
 
